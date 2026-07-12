@@ -1,0 +1,23 @@
+/* 1. 標籤選擇器 */
+body {
+    background-color: white
+}
+/* 2. 類別選擇器 */
+.title {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 24px;
+}
+.content {
+    padding: 10px;
+    border: 1px solid rgb(54, 118, 247);
+    background-color: white;
+}
+.keyword {
+    color: red;
+}
+/* 3. ID選擇器 */
+#title-hightlight {
+    text-decoration-line: underline
+}
